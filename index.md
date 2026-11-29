@@ -13,9 +13,10 @@ As such, there is absolutely no guarantee of accuracy or completeness :)
 |[&#x2B50; ASCII Posts](posts/ASCII-Posts.html)|2025-12-24|
 |[&#x2B50; Documenting projects](posts/Documenting-projects.html)|2025-08-23|
 |[&#x2B50; Making impactful presentations](posts/Making-impactful-presentations.html)|2024-01-19|
+|[C++ notes](posts/C++-notes.html)|2026-11-29|
+|[Pocket 8086](posts/Pocket-8086.html)|2026-11-28|
 |[DOS programming](posts/DOS-programming.html)|2026-10-28|
 |[JIT / recompilation](posts/JIT-recompilation.html)|2026-10-24|
-|[Pocket 8086](posts/Pocket-8086.html)|2026-10-24|
 |[Software rasterizers](posts/Software-rasterizers.html)|2026-09-13|
 |[Node-based programming, blueprints etc.](posts/Node-based-programming,-blueprints-etc.html)|2026-09-10|
 |[Fish shell](posts/Fish-shell.html)|2026-09-06|
@@ -33,7 +34,6 @@ As such, there is absolutely no guarantee of accuracy or completeness :)
 |[Python notes](posts/Python-notes.html)|2026-05-14|
 |[Batch execution & dual-use Jupyter notebooks](posts/Batch-execution-&-dual-use-Jupyter-notebooks.html)|2026-04-14|
 |[Open-source software supply chain attacks](posts/Open-source-software-supply-chain-attacks.html)|2026-04-13|
-|[C++ notes](posts/C++-notes.html)|2026-03-28|
 |[Jim Keller talks and interviews](posts/Jim-Keller-talks-and-interviews.html)|2026-03-04|
 |[Python project bootstrapping](posts/Python-project-bootstrapping.html)|2026-01-31|
 |[Computational geometry](posts/Computational-geometry.html)|2025-12-26|

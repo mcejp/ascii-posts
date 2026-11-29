@@ -1,7 +1,7 @@
 ---
 layout: post
 render_with_liquid: false
-date: 2026-03-28
+date: 2026-11-29
 title: "C++ notes"
 unlisted: true
 ---
