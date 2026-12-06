@@ -1,7 +1,7 @@
 ---
 layout: post
 render_with_liquid: false
-date: 2026-10-24
+date: 2026-11-29
 title: "JIT / recompilation"
 unlisted: true
 ---
