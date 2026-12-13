@@ -1,7 +1,7 @@
 ---
 layout: post
 render_with_liquid: false
-date: 2026-10-28
+date: 2026-12-06
 title: "DOS programming"
 unlisted: true
 ---
